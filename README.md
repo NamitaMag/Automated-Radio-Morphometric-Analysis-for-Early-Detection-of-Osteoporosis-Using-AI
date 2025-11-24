@@ -61,3 +61,8 @@ This project uses the OSLE-Dataset. Ensure your data path is set correctly:
 ```bash
 pip install torch torchvision torchaudio
 pip install transformers torchmetrics
+```
+
+### Demo Video Link
+
+[Click here to watch the demo video](https://drive.google.com/file/d/1Nwzjt-ICkxpTVpnQnIYQQ_jf4BhuRM9s/view?usp=drive_link)
