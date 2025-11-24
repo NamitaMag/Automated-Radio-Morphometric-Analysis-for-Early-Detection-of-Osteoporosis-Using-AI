@@ -24,6 +24,9 @@ The system is split into sequential modules:
 3.  **Feature Fusion:** Left and Right features are concatenated ($[\mathbf{f}_L, \mathbf{f}_R]$) and fed into separate, trained MLP classification heads.
 4.  **Ensemble Prediction:** The final diagnosis is determined by **Soft Voting** (averaging the output probabilities) from the DeiT and ResNet classifiers.
 
+<img width="742" height="562" alt="arch4 drawio" src="https://github.com/user-attachments/assets/0b98dadd-8b58-43e6-ab00-1256997d82aa" />
+
+
 ## Training
 1. Define the MandibularAnnotationDataset using your local paths.
 2. Initialize the DualBranchDeiT and DualBranchResNet models.
